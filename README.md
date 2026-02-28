@@ -58,6 +58,7 @@ Asegúrate de tener instaladas las siguientes librerías:
 
 Bash
 pip install pandas matplotlib seaborn
+
 **Ejecución:**
 
 Ejecuta la primera celda para importar las librerías y cargar los datos desde los repositorios de Alura.
